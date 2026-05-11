@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>家庭记忆站</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ========== 锚点导航 ========== -->
+  <header id="nav">
+    <div class="nav-inner">
+      <a href="#cover" class="nav-logo">记忆站</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#cover" class="nav-link active" data-target="cover">首页</a>
+        <a href="#story" class="nav-link" data-target="story">她的故事</a>
+        <a href="#timeline" class="nav-link" data-target="timeline">时光</a>
+        <a href="#gallery" class="nav-link" data-target="gallery">相册</a>
+        <a href="#letters" class="nav-link" data-target="letters">孩子们的话</a>
+        <a href="#quotes" class="nav-link" data-target="quotes">她说过</a>
+        <a href="#mothersday" class="nav-link" data-target="mothersday">每年母亲节</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ========== 1. 封面 ========== -->
+    <section id="cover" class="module">
+      <div class="cover-inner">
+        <p class="cover-subtitle reveal">她用整个人生，给了我们一个家</p>
+        <h1 class="cover-title reveal">Mama</h1>
+        <p class="cover-since reveal">陪伴了我们 <span id="yearsCount">--</span> 年</p>
+        <a href="#story" class="cover-arrow reveal" aria-label="向下滚动">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ========== 2. 她的故事 ========== -->
+    <section id="story" class="module">
+      <div class="container">
+        <h2 class="section-title reveal">她的故事</h2>
+        <div class="story-body">
+          <div class="story-text reveal">
+            <p>她是海南文昌人，在老街的骑楼下面长大。家里姐弟四个，她是老大，从小就习惯了照顾弟弟妹妹，买菜做饭、辅导作业、帮忙看店，什么都做过。那时候外婆身体不好，她十七岁就进了工厂，先是在糖厂，后来调去了海口。</p>
+            <p>她不太会说什么漂亮话。年轻时有张照片，扎着两条辫子，笑得很开，是那种不设防的笑。后来有了家，那张照片就收进了相册最里面，换成了操心孩子作业的眉头，和每天早起给我们热牛奶的背影。</p>
+            <p>她不爱旅游，最远只去过广州。她不爱麻烦人，身体不舒服能扛就扛。她爱喝老爸茶，爱去楼下跟邻居聊天，买菜要逛三个摊位比价，对微信群里转发的谣言深信不疑。她不完美，但是她是那个每天都在的人。</p>
+          </div>
+          <div class="story-photo reveal">
+            <img src="assets/photos/story.jpg" alt="她的故事" width="600" height="400" loading="lazy">
+            <p class="photo-caption">文昌老街，约1990年</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. 时间线 ========== -->
+    <section id="timeline" class="module">
+      <div class="container">
+        <h2 class="section-title reveal">时光</h2>
+        <div class="timeline" id="timelineList">
+
+          <div class="timeline-item reveal">
+            <div class="timeline-year">1969</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>出生</h3>
+              <p>在海南文昌出生，外婆给她起名带个"英"字，希望她聪明又有生命力。</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-year">1992</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>结婚</h3>
+              <p>经同事介绍认识了老爸，在文昌摆了十桌，简单但热闹。婚纱是在海口买的，花了三百块。</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-year">1994</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>大姐出生</h3>
+              <p>剖腹产，折腾了一整天。老爸在产房门口等了一宿，后来他说那时候才知道什么叫害怕。</p>
+              <img src="assets/photos/tl-1994.jpg" alt="1994年" class="timeline-img" loading="lazy">
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-year">1999</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>儿子出生</h3>
+              <p>这回是顺产，比姐姐快多了。她说这回终于知道生孩子的滋味了。</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-year">2005</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>搬进龙昆南</h3>
+              <p>在海口终于有了自己的房子，一百平，三室一厅。搬家那天她把每个房间都拖了三遍地，说要把旧房子的土气全部拖掉。</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-year">2017</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>大姐出嫁</h3>
+              <p>嫁到了海口本地，女婿是个实在人。她说以后家里少一个人吃饭，又多了一个人疼她闺女，不知道该高兴还是难过。</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-year">2020</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>退休</h3>
+              <p>办了退休手续，每个月有了退休金，但社保卡密码她记不住，每次都要儿子陪着去银行查余额。</p>
+            </div>
+          </div>
+
+          <div class="timeline-item reveal">
+            <div class="timeline-year">2023</div>
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <h3>升级做外婆</h3>
+              <p>大姐生了宝宝，她辞了返聘，专心帮忙带外孙。每天抱着小孩在楼下晒太阳，跟邻居聊的都是小孩长了几颗牙。</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. 记忆相册 ========== -->
+    <section id="gallery" class="module">
+      <div class="container">
+        <h2 class="section-title reveal">记忆相册</h2>
+        <p class="section-desc reveal">那些被照片定格的瞬间。</p>
+        <div class="gallery-grid" id="galleryGrid">
+
+          <div class="gallery-item reveal" data-src="assets/photos/g-001.jpg">
+            <img src="assets/photos/g-001.jpg" alt="文昌老家" loading="lazy">
+            <p class="gallery-caption">2000年春节<br>文昌老家，全家福，那时候奶奶还在</p>
+          </div>
+
+          <div class="gallery-item reveal" data-src="assets/photos/g-002.jpg">
+            <img src="assets/photos/g-002.jpg" alt="三亚" loading="lazy">
+            <p class="gallery-caption">2006年五一<br>三亚，第一次一家人出游，她晕车吐了一路</p>
+          </div>
+
+          <div class="gallery-item reveal" data-src="assets/photos/g-003.jpg">
+            <img src="assets/photos/g-003.jpg" alt="搬家" loading="lazy">
+            <p class="gallery-caption">2005年夏<br>搬家那天，她在厨房擦灶台</p>
+          </div>
+
+          <div class="gallery-item reveal" data-src="assets/photos/g-004.jpg">
+            <img src="assets/photos/g-004.jpg" alt="生日" loading="lazy">
+            <p class="gallery-caption">2019年12月<br>她五十岁生日，在家做的饭</p>
+          </div>
+
+          <div class="gallery-item reveal" data-src="assets/photos/g-005.jpg">
+            <img src="assets/photos/g-005.jpg" alt="大姐婚礼" loading="lazy">
+            <p class="gallery-caption">2017年春<br>大姐出嫁那天，她一直没怎么笑</p>
+          </div>
+
+          <div class="gallery-item reveal" data-src="assets/photos/g-006.jpg">
+            <img src="assets/photos/g-006.jpg" alt="外孙" loading="lazy">
+            <p class="gallery-caption">2023年秋<br>抱着外孙，她说这个小家伙长得像大姐</p>
+          </div>
+
+          <div class="gallery-item reveal" data-src="assets/photos/g-007.jpg">
+            <img src="assets/photos/g-007.jpg" alt="日常" loading="lazy">
+            <p class="gallery-caption">2024年<br>老爸茶馆，她和老爸各点一杯老爸茶坐一下午</p>
+          </div>
+
+          <div class="gallery-item reveal" data-src="assets/photos/g-008.jpg">
+            <img src="assets/photos/g-008.jpg" alt="阳台" loading="lazy">
+            <p class="gallery-caption">2025年冬<br>阳台上的花，她说养了五年终于养活了</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. 孩子们的话 ========== -->
+    <section id="letters" class="module">
+      <div class="container">
+        <h2 class="section-title reveal">孩子们的话</h2>
+        <div class="letters-list" id="lettersList">
+
+          <div class="letter-card reveal">
+            <div class="letter-author">大姐</div>
+            <blockquote class="letter-text">妈，小时候你打我最多，但我最像你。脾气像，做事也像。现在自己带孩子了，才知道你那时候有多难。谢谢你没有放弃我。</blockquote>
+            <p class="letter-date">2026年</p>
+          </div>
+
+          <div class="letter-card reveal">
+            <div class="letter-author">儿子</div>
+            <blockquote class="letter-text">妈，你总说我不够细心，可每次我回家行李箱都是你给收拾的，里面比我妈还清楚我缺什么。我工作了之后才发现，不是每个人都有人这样对你。希望你对自己好一点。</blockquote>
+            <p class="letter-date">2026年</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. 妈妈说过的话 ========== -->
+    <section id="quotes" class="module">
+      <div class="container">
+        <h2 class="section-title reveal">她说过的话</h2>
+        <div class="quotes-list" id="quotesList">
+
+          <div class="quote-card reveal">
+            <p class="quote-text">"吃饭的时候不要玩手机。"</p>
+            <p class="quote-context">从黑白屏手机说到智能手机，这个要求从来没变过。</p>
+          </div>
+
+          <div class="quote-card reveal">
+            <p class="quote-text">"你看看人家……"</p>
+            <p class="quote-context">贯穿整个童年和青春期的经典句式，百说不厌。</p>
+          </div>
+
+          <div class="quote-card reveal">
+            <p class="quote-text">"我不饿，你们先吃。"</p>
+            <p class="quote-context">几乎每顿饭都在说，我们都假装信了。</p>
+          </div>
+
+          <div class="quote-card reveal">
+            <p class="quote-text">"没事没事，什么事都没有。"</p>
+            <p class="quote-context">她说没事的时候，一般都有事。但问多了她会烦。</p>
+          </div>
+
+          <div class="quote-card reveal">
+            <p class="quote-text">"回来之前给我打个电话，我想好做什么菜。"</p>
+            <p class="quote-context">每次回家的前奏。哪怕只回来一天，她也提前想好做什么。</p>
+          </div>
+
+          <div class="quote-card reveal">
+            <p class="quote-text">"你走了我就把门锁了。"</p>
+            <p class="quote-context">送我们出门时说的，但实际上每次都站在门口看到我们转弯才回去。</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 7. 每年的母亲节 ========== -->
+    <section id="mothersday" class="module">
+      <div class="container">
+        <h2 class="section-title reveal">每年的母亲节</h2>
+        <div class="md-list" id="mdList">
+
+          <div class="md-item reveal">
+            <div class="md-year">2026</div>
+            <div class="md-content">
+              <p>做了这个网站送给她。她说搞不懂为什么要搞个网站，但看了好几遍故事那页，说写得还行。</p>
+              <p class="md-gift">礼物：白玫瑰 + 这个网站</p>
+              <img src="assets/photos/md-2026.jpg" alt="2026年母亲节" class="md-img" loading="lazy">
+            </div>
+          </div>
+
+          <div class="md-item reveal">
+            <div class="md-year">2025</div>
+            <div class="md-content">
+              <p>带她去吃了文昌的老爸茶，还是小时候带她去的那家。她说我还记得路，其实我根本不认识，是她一路指挥我开的。</p>
+              <p class="md-gift">礼物：一条丝巾</p>
+            </div>
+          </div>
+
+          <div class="md-item reveal">
+            <div class="md-year">2024</div>
+            <div class="md-content">
+              <p>那年在广州出差赶不回来，打了个电话。她在电话里说忙就不用回来了，但晚上微信发来一条消息："吃饭了吗？"</p>
+              <p class="md-gift">礼物：一个电动泡脚桶</p>
+            </div>
+          </div>
+
+          <div class="md-item reveal">
+            <div class="md-year">2023</div>
+            <div class="md-content">
+              <p>那一年大姐刚生完小孩，她是主力带娃，比上班还累。母亲节那天大姐给她包了个红包，她推了半天，最后还是收下了。</p>
+              <p class="md-gift">礼物：一束康乃馨 + 大姐的红包</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 8. 尾声 ========== -->
+    <section id="ending" class="module">
+      <div class="container">
+        <div class="ending-inner reveal">
+          <p class="ending-main">谢谢你，妈妈。</p>
+          <p class="ending-sub">这个网站会一直在，等着记录更多故事。</p>
+        </div>
+        <div class="guestbook reveal">
+          <h3 class="guestbook-title">留言</h3>
+          <form class="guestbook-form" id="guestbookForm">
+            <input type="text" class="guestbook-input" id="guestName" placeholder="你的名字" maxlength="20" autocomplete="off">
+            <textarea class="guestbook-textarea" id="guestText" placeholder="留下一句话……" maxlength="200"></textarea>
+            <button type="submit" class="guestbook-btn">留下</button>
+          </form>
+          <div class="guestbook-entries" id="guestbookEntries"></div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== 灯箱 ========== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="图片预览">
+    <button class="lightbox-close" id="lightboxClose" aria-label="关闭">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="18" y1="6" x2="6" y2="18"></line>
+        <line x1="6" y1="6" x2="18" y2="18"></line>
+      </svg>
+    </button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="">
+    <p class="lightbox-caption" id="lightboxCaption"></p>
+  </div>
+
+  <!-- ========== 页脚 ========== -->
+  <footer class="site-footer">
+    <p>家庭记忆站 · 始于 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
